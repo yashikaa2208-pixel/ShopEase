@@ -1,0 +1,10 @@
+export const products = [
+  { id: 1, name: "Classic Runner Sneakers", category: "Tech & Gadgets", price: 2499, oldPrice: 3299, rating: 4.8, image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700", description: "Comfortable everyday sneakers with a clean, sporty look." },
+  { id: 2, name: "Minimal Wrist Watch", category: "Everyday Finds", price: 1899, oldPrice: 2499, rating: 4.6, image: "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=700", description: "A timeless watch that works with every outfit." },
+  { id: 3, name: "Everyday Tote Bag", category: "Style & Fashion", price: 999, oldPrice: 1299, rating: 4.7, image: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=700", description: "A roomy and versatile tote for all your daily essentials." },
+  { id: 4, name: "Classic Sunglasses", category: "Style & Fashion", price: 799, oldPrice: 1099, rating: 4.5, image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700", description: "Easy-to-style sunglasses with a classic silhouette." },
+  { id: 5, name: "Wireless Headphones", category: "Tech & Gadgets", price: 2999, oldPrice: 3999, rating: 4.9, image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700", description: "Enjoy your favourite music with comfortable wireless sound." },
+  { id: 6, name: "Simple Gold Necklace", category: "Jewellery", price: 1199, oldPrice: 1599, rating: 4.6, image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700", description: "A subtle finishing touch for everyday outfits." },
+  { id: 7, name: "Ceramic Coffee Mug", category: "Everyday Finds", price: 499, oldPrice: 699, rating: 4.7, image: "https://images.unsplash.com/photo-1514228742587-6b1558f2d3d4?w=700", description: "A simple ceramic mug for your favourite morning drink." },
+  { id: 8, name: "Everyday Backpack", category: "Style & Fashion", price: 1599, oldPrice: 1999, rating: 4.8, image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700", description: "A practical backpack for work, college and travel." }
+];
